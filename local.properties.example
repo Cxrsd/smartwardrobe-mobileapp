@@ -1,0 +1,5 @@
+# путь к Android SDK (в теории Android Studio заполняет автоматически)
+sdk.dir=/Users/username/Library/Android/sdk
+
+# ключ OpenWeatherMap (бесплатный тир: openweathermap.org/api)
+WEATHER_API_KEY=key

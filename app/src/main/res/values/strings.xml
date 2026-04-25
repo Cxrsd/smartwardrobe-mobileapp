@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Wardrobe</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_wardrobe">Гардероб</string>
+    <string name="nav_outfits">Образы</string>
+</resources>

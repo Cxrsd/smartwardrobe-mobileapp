@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Photo -->
+        <ImageView
+            android:id="@+id/iv_detail_photo"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Фото"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Name -->
+        <TextView
+            android:id="@+id/tv_detail_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Properties -->
+        <TextView android:id="@+id/tv_detail_category" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="14sp" android:layout_marginBottom="2dp" />
+        <TextView android:id="@+id/tv_detail_style" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="14sp" android:layout_marginBottom="2dp" />
+        <TextView android:id="@+id/tv_detail_color" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="14sp" android:layout_marginBottom="2dp" />
+        <TextView android:id="@+id/tv_detail_warmth" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="14sp" android:layout_marginBottom="2dp" />
+        <TextView android:id="@+id/tv_detail_season" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="14sp" android:layout_marginBottom="12dp" />
+
+        <!-- ── Status section ─────────────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Состояние"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btn_status_fresh"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:text="Свежая"
+                android:backgroundTint="#4CAF50"
+                android:textColor="@android:color/white"
+                style="@style/Widget.Material3.Button" />
+
+            <Button
+                android:id="@+id/btn_status_worn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:text="Ношеная"
+                android:backgroundTint="#FFC107"
+                android:textColor="@android:color/black"
+                style="@style/Widget.Material3.Button" />
+
+            <Button
+                android:id="@+id/btn_status_dirty"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Грязная"
+                android:backgroundTint="#F44336"
+                android:textColor="@android:color/white"
+                style="@style/Widget.Material3.Button" />
+
+        </LinearLayout>
+
+        <!-- ── Wear stats ──────────────────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Статистика"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <TextView android:id="@+id/tv_detail_worn_count" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="14sp" android:layout_marginBottom="2dp" />
+        <TextView android:id="@+id/tv_detail_context_stats" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="14sp" android:layout_marginBottom="16dp" />
+
+        <!-- ── Tags ────────────────────────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Теги"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chip_group_detail_tags"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <EditText
+                android:id="@+id/et_detail_new_tag"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Новый тег"
+                android:inputType="text" />
+
+            <Button
+                android:id="@+id/btn_detail_add_tag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+"
+                style="@style/Widget.Material3.Button.TonalButton" />
+
+        </LinearLayout>
+
+        <!-- Edit -->
+        <Button
+            android:id="@+id/btn_detail_edit"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Редактировать"
+            android:layout_marginBottom="8dp"
+            style="@style/Widget.Material3.Button.TonalButton" />
+
+        <!-- Delete -->
+        <Button
+            android:id="@+id/btn_detail_delete"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Удалить вещь"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#E53935" />
+
+    </LinearLayout>
+</ScrollView>
